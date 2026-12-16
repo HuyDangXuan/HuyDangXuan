@@ -1,6 +1,6 @@
 {
   "username": "HuyDangXuan",
-  "headerName": "HUY DANG",
+  "headerName": "HUY DANG XUAN",
   "role": "CS Student @ Hanoi · Full-stack, C#/.NET & Applied AI",
   "location": "Ha Noi, Vietnam",
   "websiteLabel": "fshdx2105.id.vn",
@@ -105,22 +105,30 @@
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "surface": "#F4E8E0",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "secondary": "#7A5E5A",
-      "accent": "#E1141A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "card": "#FAFAFC",
+      "surface": "#F0F0F4",
+      "border": "#DCDCE4",
+      "text": "#0D0D12",
+      "secondary": "#626270",
+      "accent": "#111116",
+      "highlight": "#4E4E5E",
+      "shimmer": "#0D0D12",
+      "squares": ["#EAEAF0", "#C8C8D4", "#8E8E9E", "#4A4A58", "#111116"],
+      "portraitShades": ["#EAEAF0", "#09090D", "#22222A", "#40404C", "#626272", "#888898", "#B4B4C2", "#D6D6E0"],
+      "languageSwatches": ["#111116", "#52525E", "#0284C7", "#7C3AED", "#059669", "#D97706", "#94A3B8"]
     },
     "dark": {
-      "card": "#140A0B",
-      "surface": "#1D0E10",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "secondary": "#A98F8B",
-      "accent": "#FF5A5E",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#0B0B0D",
+      "surface": "#131317",
+      "border": "#26262E",
+      "text": "#F5F5F7",
+      "secondary": "#90909E",
+      "accent": "#FFFFFF",
+      "highlight": "#D4D4DE",
+      "shimmer": "#FFFFFF",
+      "squares": ["#17171C", "#30303A", "#565666", "#9898A8", "#F4F4F6"],
+      "portraitShades": ["#17171C", "#222229", "#373742", "#525260", "#767686", "#A4A4B4", "#D4D4DE", "#FFFFFF"],
+      "languageSwatches": ["#F4F4F6", "#A1A1B0", "#38BDF8", "#A78BFA", "#34D399", "#FBBF24", "#64748B"]
     }
   }
 }

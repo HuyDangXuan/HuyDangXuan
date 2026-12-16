@@ -476,10 +476,8 @@ function wrapSvg({ width, height, title, palette, fontCss, baseCss = '', animCss
     `${fontCss}\n` +
     `svg{font-family:'JetBrains Mono',monospace;shape-rendering:geometricPrecision;}\n` +
     `text{font-family:'JetBrains Mono',monospace;}\n` +
-    `${baseCss}\n` +
-    `@media (prefers-reduced-motion: no-preference){\n` +
+    `${baseCss ? `${baseCss}\n` : ''}` +
     `${animCss}\n` +
-    `}\n` +
     `]]></style>\n` +
     `<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="16" fill="${palette.card}" stroke="${palette.border}" stroke-width="1"/>\n` +
     `${body}\n` +
@@ -611,10 +609,9 @@ async function renderHeader(config, avatarGrid, mode) {
     `<stop offset="100%" stop-color="${palette.card}" stop-opacity="0.95"/>` +
     `</linearGradient>`;
 
-  // Default (reduced-motion) shows static full-name fit; animated mode shows scrolling LED marquee!
-  const baseCss = `.marquee-anim{display:none;}.marquee-static{display:inline;}`;
+  const baseCss = `.marquee-anim{display:inline;}.marquee-static{display:none;}`;
 
-  let animCss = `.marquee-anim{display:inline;}.marquee-static{display:none;}`;
+  let animCss = '';
   animCss += makeWaveKeyframes('av', avBuckets, 0, 18, 86, 95);
   for (let i = 0; i < avBuckets; i += 1) {
     animCss += `.av${i}{animation:av${i} 12s ease-in-out infinite;}`;

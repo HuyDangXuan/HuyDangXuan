@@ -1,0 +1,126 @@
+{
+  "username": "HuyDangXuan",
+  "headerName": "HUY DANG",
+  "role": "CS Student @ Hanoi · Full-stack, C#/.NET & Applied AI",
+  "location": "Ha Noi, Vietnam",
+  "websiteLabel": "fshdx2105.id.vn",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.05,
+    "top": 0.12,
+    "width": 0.9,
+    "height": 0.86
+  },
+  "about": [
+    {
+      "message": "feat: building multi-instance automation & applied AI tools",
+      "date": "today"
+    },
+    {
+      "message": "study: exploring distributed systems, WebGL & AI agents",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched decentralized carbon credit trading system",
+      "date": "last month"
+    },
+    {
+      "message": "init: started CS & software engineering journey in Hanoi",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "C#", "icon": "custom:csharp" },
+    { "name": ".NET", "icon": "siDotnet" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Cloudflare", "icon": "siCloudflare" },
+    { "name": "Solidity", "icon": "siSolidity" }
+  ],
+  "projects": [
+    {
+      "name": "decentralized-carbon-trading",
+      "url": "https://github.com/HuyDangXuan/decentralized-carbon-trading",
+      "description": "Voluntary carbon credit trading powered by ERC-1155, IPFS, and multi-agent double auction.",
+      "language": "Python",
+      "tags": ["Blockchain", "ERC-1155", "Multi-Agent"]
+    },
+    {
+      "name": "ASP.NET-HV-Travel",
+      "url": "https://github.com/HuyDangXuan/ASP.NET-HV-Travel",
+      "description": "Full-stack travel booking web platform deployed with Docker and Cloudflare Tunnel.",
+      "language": "C#",
+      "tags": ["ASP.NET", "Docker", "Cloudflare"]
+    },
+    {
+      "name": "React-native-HV-Travel",
+      "url": "https://github.com/HuyDangXuan/React-native-HV-Travel",
+      "description": "Cross-platform mobile application for browsing and booking HV-Travel tour packages.",
+      "language": "TypeScript",
+      "tags": ["React Native", "Mobile", "Travel"]
+    },
+    {
+      "name": "Multi-Instance-Process-Orchestration",
+      "url": "https://github.com/HuyDangXuan/Multi-Instance-Process-Orchestration",
+      "description": "Parallel multi-instance automation and process orchestration toolkit for desktop workflows.",
+      "language": "C#",
+      "tags": [".NET", "Automation", "Systems"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@HuyDangXuan",
+      "url": "https://github.com/HuyDangXuan",
+      "icon": "siGithub"
+    },
+    {
+      "label": "Website",
+      "handle": "fshdx2105.id.vn",
+      "url": "https://www.fshdx2105.id.vn/",
+      "icon": "custom:globe"
+    },
+    {
+      "label": "Telegram",
+      "handle": "@HuyDangXuan",
+      "url": "https://t.me/HuyDangXuan",
+      "icon": "siTelegram"
+    },
+    {
+      "label": "Email",
+      "handle": "contact@fshdx2105.id.vn",
+      "url": "mailto:contact@fshdx2105.id.vn",
+      "icon": "custom:mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "surface": "#F4E8E0",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "surface": "#1D0E10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#FF5A5E",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
